@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>متجر عمار</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    background:#f3e8da;
+    font-family:'Cairo', sans-serif;
+}
+
+.container{
+    width:95%;
+    max-width:1100px;
+    margin:auto;
+    padding:30px 0;
+}
+
+/* ===== صورة العرض ===== */
+
+.banner{
+    position:relative;
+}
+
+.banner img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* تغطية ريفا */
+.logo-cover{
+    position:absolute;
+    top:45px;
+    right:260px;
+    width:300px;
+    height:120px;
+    background:#f3e8da;
+    border-radius:20px;
+}
+
+/* عمار */
+.new-logo{
+    position:absolute;
+    top:55px;
+    right:300px;
+    font-size:60px;
+    font-weight:900;
+    color:#8b0000;
+}
+
+/* ===== المنتجات ===== */
+
+.products{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    margin:15px 0;
+    font-size:28px;
+}
+
+.price{
+    font-size:24px;
+    font-weight:900;
+    color:#8b0000;
+    margin:10px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:linear-gradient(45deg,#8b0000,#b22222);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.green{color:#2e7d32;}
+.lightgreen{color:#689f38;}
+.red{color:#c62828;}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- صورة العرض -->
+    <div class="banner">
+        <img src="ammar-offer.jpg" alt="عرض عمار">
+        <div class="logo-cover"></div>
+        <div class="new-logo">عمار</div>
+    </div>
+
+    <!-- المنتجات المنفصلة -->
+    <div class="products">
+
+        <div class="card">
+            <h2 class="green">سدر طبيعي</h2>
+            <div class="price">39 ريال</div>
+            <a href="#" class="btn">أضف للسلة</a>
+        </div>
+
+        <div class="card">
+            <h2 class="lightgreen">حناء نقي</h2>
+            <div class="price">39 ريال</div>
+            <a href="#" class="btn">أضف للسلة</a>
+        </div>
+
+        <div class="card">
+            <h2 class="red">مشاط أصلي</h2>
+            <div class="price">39 ريال</div>
+            <a href="#" class="btn">أضف للسلة</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
